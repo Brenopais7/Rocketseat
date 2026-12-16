@@ -1,71 +1,42 @@
-# Rocketseat
-# 🚀 Curso Full Stack – Rocketseat
+<p align="center">
+  <img src="./img/images.jpg" alt="Rocketseat" />
+</p>
 
-Este repositório é dedicado à minha **rotina de estudos no curso Full Stack da Rocketseat**.  
-Aqui organizo todo o conteúdo estudado, exercícios práticos, projetos e anotações, acompanhando minha evolução contínua como desenvolvedor.
+# 🚀 Estudos Full Stack — Rocketseat
 
-A estrutura do repositório segue os **níveis do curso**, separados em pastas para manter clareza, organização e histórico de aprendizado.
+Repositório dos meus exercícios e projetos do curso Full Stack da Rocketseat.
 
----
+## 📚 Progresso
 
-## 🧭 Estrutura do Curso
+- ✅ Git e GitHub
+- ✅ Primeiros passos com HTML
+- ✅ Fundamentos de CSS
 
-### 📌 Fundamentos
-- Fundamentos da Programação Web e Setup
+## 🧪 Projetos
+
+| Projeto | Conteúdo |
+| --- | --- |
+| [Página de Receita](./Full-Stack/4%20-%20Conhecendo%20CSS/1%20-%20P%C3%A1gina%20de%20Receita/) | Estrutura HTML, tipografia, Box Model e estilização |
+| [Local Turístico](./Full-Stack/4%20-%20Conhecendo%20CSS/2%20-%20Local%20Turistico/) | Semântica, Flexbox, imagens, listas e layout |
+
+## 🛠️ Tecnologias
+
+- HTML5
+- CSS3
 - Git e GitHub
 
-### 🎨 Front-end
-- Fundamentos do HTML e do CSS  
-- Avançando no HTML e CSS  
-- JavaScript  
-- TypeScript  
+## 📂 Organização
 
-### ⚙️ Back-end
-- Iniciando no Node.js  
-- API REST com Node.js  
-- Node.js com Containers  
-- Bônus: API do Refund 2.0  
+```text
+Full-Stack/
+├── 2 - Git e GitHub
+├── 3 - Primeiros passos Html
+├── 4 - Conhecendo CSS
+└── 5 - IA no Aprendizado
+```
 
-### ⚛️ React
-- Iniciando no React  
-- Avançando no React  
+## 🎯 Objetivos
 
-### 🧠 Outros
-- HelpDesk  
-- Certificado final  
-
----
-
-## 📂 Organização das Pastas
-
-Cada módulo do curso possui sua própria pasta contendo:
-- Exercícios práticos  
-- Projetos desenvolvidos durante as aulas  
-- Anotações e testes  
-- Experimentos pessoais relacionados ao conteúdo  
-
-Essa organização reflete minha disciplina de estudos e facilita revisões futuras.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- HTML5  
-- CSS3  
-- JavaScript  
-- TypeScript  
-- Node.js  
-- React  
-- Git & GitHub  
-- APIs REST  
-- Containers (Docker)  
-
----
-
-## 🎯 Objetivo
-
-Consolidar conhecimentos em desenvolvimento web full stack, aplicando boas práticas, versionamento de código e aprendizado contínuo, com foco em evolução profissional.
-
----
-
-📌 *Este repositório está em constante atualização conforme avanço no curso.*
+- Fortalecer fundamentos de HTML e CSS
+- Praticar Git e organização de projetos
+- Evoluir para JavaScript, TypeScript, React e Node.js
